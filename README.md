@@ -6,7 +6,7 @@ I build AI-based systems and explore how data can solve real-world problems.
 
 If an idea pops into my head, I'll experiment with it, learn from it, and keep improving.
 
-My main tech stack is Python, Flask, Pandas, NumPy, Seaborn, Matplotlib, and other ML/AI libraries.
+My main tech stack is Python, Flask, Pandas, NumPy, Seaborn, Matplotlib and scikit-learn.
 
 I'm currently focused on learning, experimenting, and building out my first set of projects—more coming soon!
 
