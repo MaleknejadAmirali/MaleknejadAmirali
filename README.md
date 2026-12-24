@@ -1,16 +1,17 @@
 ### Hey there! 👋
 
-I'm [Amirali](https://github.com/MaleknejadAmirali), a [your role, e.g., developer] based in [your location].
+I'm [Amirali](https://github.com/MaleknejadAmirali), an aspiring AI & Machine Learning engineer.
 
-I build [what you like to build, e.g., web apps, tools, games].
+I build AI-based systems and explore how data can solve real-world problems.
 
-If an idea pops into my head, chances are I'll build it and ship it.
+If an idea pops into my head, I'll experiment with it, learn from it, and keep improving.
 
-My main tech stack is [your real languages & frameworks]. My favorite tools are [your favorite tools].
+My main tech stack is Python, Flask, Pandas, NumPy, Seaborn, Matplotlib, and other ML/AI libraries.
 
-I've got a bunch of pinned projects, but my favorite is [Project Name](https://github.com/MaleknejadAmirali/REPO_NAME).
+I'm currently focused on learning, experimenting, and building out my first set of projects—more coming soon!
 
 **Fun Facts:**
-- [Fun fact 1]
-- [Fun fact 2]
-- **Hobbies:** [your hobbies]
+- I'm always diving into a new paper, course, or dataset just to see what I can figure out
+- I treat every bug and failed model run as a stepping stone to getting better
+- Big fan of clean notebooks, good visualizations, and turning theory into working code
+- **Hobbies:** continuous learning, tinkering with AI tools, reading up on tech, and building side experiments
